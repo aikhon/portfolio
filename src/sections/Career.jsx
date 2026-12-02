@@ -24,7 +24,16 @@ function CareerEntry({ job }) {
       </summary>
       <div className="career-detail">
         <p className="career-meta">{job.type} · {job.location}</p>
-        <Highlights items={job.highlights} />
+        {job.positions ? (
+          job.positions.map((position) => (
+            <div key={position.role} className="career-position">
+              <h4>{position.role} <span>· {position.period}</span></h4>
+              <Highlights items={position.highlights} />
+            </div>
+          ))
+        ) : (
+          <Highlights items={job.highlights} />
+        )}
         <p className="stack-list">{job.tags.join(' · ')}</p>
         {job.url && <ExternalLink className="text-link" href={job.url}>company website <span aria-hidden="true">↗</span></ExternalLink>}
       </div>

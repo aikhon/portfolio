@@ -110,6 +110,9 @@ h1 { font-size: clamp(32px, 5.5vw, 43px); font-weight: 550; letter-spacing: -1.9
 
 .career-group + .career-group { margin-top: 30px; }
 .career-group-title { font-size: 12px; font-weight: 500; color: var(--accent); margin-bottom: 2px; }
+.career-position + .career-position { margin-top: 14px; }
+.career-position h4 { margin: 0 0 6px; font-size: 13px; font-weight: 500; color: var(--heading); }
+.career-position h4 span { font-size: 11px; font-weight: 400; color: var(--muted); }
 .career-entry summary { display: grid; grid-template-columns: 88px minmax(0, 1fr) 16px; align-items: baseline; gap: 10px; padding: 14px 0; list-style: none; border-radius: 2px; }
 summary::-webkit-details-marker { display: none; }
 .career-list > li + li { border-top: 1px solid var(--line); }
