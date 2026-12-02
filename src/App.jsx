@@ -41,7 +41,7 @@ export default function App() {
         </section>
       </main>
       <footer className="site-footer">
-        <span>© {new Date().getFullYear()} {site.name}</span>
+        <span>© {new Date().getFullYear()} {site.name} · <span lang="ru">Алихан Ихласов</span></span>
         <a href="#home">back to top <span aria-hidden="true">↑</span></a>
       </footer>
     </div>
