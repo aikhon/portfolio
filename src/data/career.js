@@ -1,8 +1,15 @@
 export const career = [
   {
+    company: "ASA Technologies",
+    role: "System Administration Engineer · Junior",
+    period: "Now",
+    location: "Atyrau, Kazakhstan",
+    type: "Full-time",
+  },
+  {
     company: "Kaspi Montazh Service",
     role: "IT Engineer",
-    period: "Now",
+    period: "2026",
     location: "Atyrau, Kazakhstan",
     type: "Full-time",
     highlights: [
@@ -60,33 +67,35 @@ export const career = [
   },
   {
     company: "Tengizchevroil",
-    role: "HR Intern",
-    period: "May 2026",
+    role: "HR Intern · Finance Intern",
+    period: "2025–26",
     location: "Atyrau, Kazakhstan",
     type: "Internship",
-    highlights: [
-      "Automated searches for requested data in OneDrive folders with a Python script.",
+    positions: [
+      {
+        role: "HR Intern",
+        period: "May 2026",
+        highlights: [
+          "Automated searches for requested data in OneDrive folders with a Python script.",
+        ],
+      },
+      {
+        role: "Finance Intern",
+        period: "Jun 2025",
+        highlights: [
+          "Received a recommendation letter from team lead Abylai Sariyev for my work.",
+        ],
+      },
     ],
     tags: [
       "Python",
       "Excel",
       "SharePoint",
       "Power Automate",
+      "Oracle JD Edwards",
       "PowerShell",
       "Bash",
     ],
-    url: "https://www.tengizchevroil.com",
-  },
-  {
-    company: "Tengizchevroil",
-    role: "Finance Intern",
-    period: "Jun 2025",
-    location: "Atyrau, Kazakhstan",
-    type: "Internship",
-    highlights: [
-      "Received a recommendation letter from team lead Abylai Sariyev for my work.",
-    ],
-    tags: ["Excel", "Oracle JD Edwards", "SharePoint", "Power Automate"],
     url: "https://www.tengizchevroil.com",
   },
 ];

@@ -25,10 +25,12 @@ export function Hero() {
           that make someone’s day easier.
         </p>
         <p>
-          Currently an IT engineer at{" "}
-          <a href="#career">Kaspi Montazh Service</a>. Previously, I built and
-          supported three restaurant products at <a href="#career">TheTochka</a>{" "}
-          and worked on backend APIs at <a href="#career">Robosoft</a>.
+          Currently a junior system administration engineer at{" "}
+          <a href="#career">ASA Technologies</a>. Previously, I was an IT
+          engineer at <a href="#career">Kaspi Montazh Service</a>, built and
+          supported three restaurant products at{" "}
+          <a href="#career">TheTochka</a>, and worked on backend APIs at{" "}
+          <a href="#career">Robosoft</a>.
         </p>
       </div>
       <div className="intro-links">
