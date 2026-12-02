@@ -1,8 +1,15 @@
 export const career = [
   {
+    company: "ASA Technologies",
+    role: "System Administration Engineer · Junior",
+    period: "Now",
+    location: "Atyrau, Kazakhstan",
+    type: "Full-time",
+  },
+  {
     company: "Kaspi Montazh Service",
     role: "IT Engineer",
-    period: "Now",
+    period: "2026",
     location: "Atyrau, Kazakhstan",
     type: "Full-time",
     highlights: [
