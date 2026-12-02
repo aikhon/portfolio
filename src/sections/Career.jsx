@@ -34,7 +34,7 @@ function CareerEntry({ job }) {
         ) : (
           <Highlights items={job.highlights} />
         )}
-        <p className="stack-list">{job.tags.join(' · ')}</p>
+        {job.tags?.length > 0 && <p className="stack-list">{job.tags.join(' · ')}</p>}
         {job.url && <ExternalLink className="text-link" href={job.url}>company website <span aria-hidden="true">↗</span></ExternalLink>}
       </div>
     </details>
