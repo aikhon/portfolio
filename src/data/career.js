@@ -17,6 +17,7 @@ export const career = [
       "Set up computers for field workers in container-based offices.",
     ],
     tags: ["React", "Next.js", "Payload CMS", "Figma", "SharePoint", "Excel"],
+    url: "https://kaspims.kz",
   },
   {
     company: "TheTochka",
