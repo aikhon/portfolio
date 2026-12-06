@@ -1,11 +1,5 @@
 import { useEffect, useRef } from 'react'
-
-// Snow falls only in winter months (December to February).
-const WINTER_MONTHS = [11, 0, 1]
-
-function isWinter(date = new Date()) {
-  return WINTER_MONTHS.includes(date.getMonth())
-}
+import { isWinter } from '../utils/season.js'
 
 function createFlake(width, height, anywhere) {
   return {
