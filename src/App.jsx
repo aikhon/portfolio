@@ -17,7 +17,7 @@ export default function App() {
   const festive = isFestiveSeason()
 
   return (
-    <div className="page-shell">
+    <div className={festive ? 'page-shell festive' : 'page-shell'}>
       <Snow />
       {festive && <Garland />}
       <a href="#main" className="skip-link">Skip to content</a>

@@ -152,7 +152,7 @@ test('all text colors meet WCAG AA contrast in both themes, including hover surf
   for (const theme of [':root', ':root.dark']) {
     const block = css.slice(css.indexOf(`${theme} {`)).split('}')[0]
     const tokens = Object.fromEntries([...block.matchAll(/--([\w-]+): #(\w{6})/g)].map(match => [match[1], match[2]]))
-    for (const foreground of ['heading', 'body', 'muted', 'accent']) {
+    for (const foreground of ['heading', 'body', 'muted', 'accent', 'festive']) {
       for (const background of ['canvas', 'hover']) {
         const [lighter, darker] = [luminance(tokens[foreground]), luminance(tokens[background])].sort((a, b) => b - a)
         assert.ok((lighter + .05) / (darker + .05) >= 4.5, `${theme}: ${foreground} on ${background}`)
