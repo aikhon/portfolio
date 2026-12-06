@@ -8,12 +8,14 @@ import { Career } from './sections/Career.jsx'
 import { Education } from './sections/Education.jsx'
 import { About } from './sections/About.jsx'
 import { useScrollReveal } from './hooks/useScrollReveal.js'
+import { Snow } from './components/Snow.jsx'
 
 export default function App() {
   const mainRef = useScrollReveal()
 
   return (
     <div className="page-shell">
+      <Snow />
       <a href="#main" className="skip-link">Skip to content</a>
       <header className="site-header">
         <a href="#home" className="wordmark" aria-label="Alikhan Ikhlassov, home">ai<span aria-hidden="true">.</span></a>
