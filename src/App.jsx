@@ -9,13 +9,17 @@ import { Education } from './sections/Education.jsx'
 import { About } from './sections/About.jsx'
 import { useScrollReveal } from './hooks/useScrollReveal.js'
 import { Snow } from './components/Snow.jsx'
+import { Garland } from './components/Garland.jsx'
+import { isFestiveSeason } from './utils/season.js'
 
 export default function App() {
   const mainRef = useScrollReveal()
+  const festive = isFestiveSeason()
 
   return (
     <div className="page-shell">
       <Snow />
+      {festive && <Garland />}
       <a href="#main" className="skip-link">Skip to content</a>
       <header className="site-header">
         <a href="#home" className="wordmark" aria-label="Alikhan Ikhlassov, home">ai<span aria-hidden="true">.</span></a>
