@@ -1,5 +1,5 @@
 export const site = {
   name: 'Alikhan Ikhlassov',
-  email: 'ibatollaalikhan@gmail.com',
+  email: 'alikhan@ikhlassov.com',
   resumeUrl: '/cv/cv.pdf',
 }
