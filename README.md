@@ -39,7 +39,7 @@ The share image is committed as `public/social-preview.png`. Edit `scripts/gener
 
 References: [Arlan Rakhmetzhanov](https://www.arlanrakh.com/) and [Dimash Aizharykov](https://dimash.cc/). The direction takes their narrow reading layout, personal voice, and emphasis on concrete work; copy, photographs, and identity come from this repository.
 
-The existing project descriptions, six roles, two education entries, nine milestones, CV, and social profiles are retained and edited for clarity. Dates remain as supplied; experience is arranged by relevance, rather than implying precise employment ranges. No performance metrics or additional clients have been invented. The WhatsApp number uses Kazakhstan’s international `+7` format in place of the original domestic `8` prefix.
+The existing project descriptions, six roles, two education entries, nine milestones, CV, and social profiles are retained and edited for clarity. Dates remain as supplied; experience is arranged by relevance, rather than implying precise employment ranges. No performance metrics or additional clients have been invented.
 
 ## Verification limits
 
