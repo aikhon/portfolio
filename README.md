@@ -31,7 +31,7 @@ Run `pnpm photos` after replacing a photograph. This generates 300px and 600px W
 
 Career history and education milestones use native `<details>` elements. Navigation uses normal anchor links. Reduced-motion preferences are respected. Theme persistence is optional and safely handles blocked storage.
 
-Search and social-sharing metadata live in `index.html`, including the canonical URL, Open Graph and Twitter cards, and Person structured data. The public URL is `https://aikhon.vercel.app/`; update every occurrence there if the domain changes.
+Search and social-sharing metadata live in `index.html`, including the canonical URL, Open Graph and Twitter cards, and Person structured data. The public URL is `https://ikhlassov.com/`; update every occurrence there if the domain changes.
 
 The share image is committed as `public/social-preview.png`. Edit `scripts/generate-social-image.mjs` and run `node scripts/generate-social-image.mjs` to regenerate it. The image is static so link previews work without running JavaScript.
 
@@ -39,7 +39,7 @@ The share image is committed as `public/social-preview.png`. Edit `scripts/gener
 
 References: [Arlan Rakhmetzhanov](https://www.arlanrakh.com/) and [Dimash Aizharykov](https://dimash.cc/). The direction takes their narrow reading layout, personal voice, and emphasis on concrete work; copy, photographs, and identity come from this repository.
 
-The existing project descriptions, six roles, two education entries, nine milestones, CV, and social profiles are retained and edited for clarity. Dates remain as supplied; experience is arranged by relevance, rather than implying precise employment ranges. No performance metrics or additional clients have been invented. The WhatsApp number uses Kazakhstan’s international `+7` format in place of the original domestic `8` prefix.
+The existing project descriptions, six roles, two education entries, nine milestones, CV, and social profiles are retained and edited for clarity. Dates remain as supplied; experience is arranged by relevance, rather than implying precise employment ranges. No performance metrics or additional clients have been invented.
 
 ## Verification limits
 
